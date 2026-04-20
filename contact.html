@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Apex Vision</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Apex<span>Vision</span></a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="projects.html" class="nav__link">Проекты</a></li>
+                    <li><a href="contact.html" class="nav__link nav__link--active">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h1 class="hero__title" style="font-size: 3rem;">Свяжитесь с нами</h1>
+                    <p>Москва, ул. Архитектора Щусева, 12<br>+7 (495) 000-00-00<br>hello@apexvision.ru</p>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form__group">
+                        <input type="text" class="form__input" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" class="form__input" placeholder="Email" required>
+                    </div>
+                    <div class="form__group">
+                        <textarea class="form__input" rows="5" placeholder="Опишите ваш проект"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Отправить запрос</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Apex Vision Bureau.</p>
+        </div>
+    </footer>
+</body>
+</html>

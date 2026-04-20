@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Vision | Архитектурное бюро</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Apex<span>Vision</span></a>
+            
+            <input type="checkbox" id="burger-toggle" class="burger-checkbox">
+            <label for="burger-toggle" class="burger">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link nav__link--active">Главная</a></li>
+                    <li><a href="projects.html" class="nav__link">Проекты</a></li>
+                    <li><a href="contact.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Проектируем пространство для жизни и вдохновения</h1>
+                <a href="projects.html" class="btn">Смотреть проекты</a>
+            </div>
+        </section>
+
+        <section class="section about">
+            <div class="container">
+                <div class="contact-layout">
+                    <div class="about__content">
+                        <h2 class="section__title">О бюро</h2>
+                    </div>
+                    <div class="about__text">
+                        <p>Apex Vision — это команда архитекторов, объединенных стремлением к функциональному минимализму. Мы верим, что архитектура должна быть вне времени, сочетая в себе эстетику и современные технологии.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section principles" style="background: #f0f0f0;">
+            <div class="container">
+                <h2 class="section__title">Наши принципы</h2>
+                <div class="principles__grid">
+                    <article class="principle-card">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        <h3 class="principle-card__title">Функциональность</h3>
+                        <p>Каждый квадратный метр должен работать на комфорт пользователя.</p>
+                    </article>
+                    <article class="principle-card">
+                        <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                        <h3 class="principle-card__title">Эстетика</h3>
+                        <p>Чистые линии и натуральные материалы создают гармонию.</p>
+                    </article>
+                    <article class="principle-card">
+                        <svg viewBox="0 0 24 24"><path d="M20 7h-9l-3-3H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2z"/></svg>
+                        <h3 class="principle-card__title">Инновации</h3>
+                        <p>Используем передовые методы экологичного строительства.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__socials">
+                <a href="#">Instagram</a>
+                <a href="#">Behance</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <p class="footer__copy">&copy; 2024 Apex Vision Bureau. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
